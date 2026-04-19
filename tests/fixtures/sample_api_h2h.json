@@ -1,0 +1,88 @@
+{
+  "filters": {
+    "limit": 5
+  },
+  "resultSet": {
+    "count": 5
+  },
+  "aggregates": {
+    "numberOfMatches": 5
+  },
+  "matches": [
+    {
+      "id": 432101,
+      "utcDate": "2026-04-23T19:00:00Z",
+      "status": "FINISHED",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "id": 57,
+        "name": "Arsenal FC"
+      },
+      "awayTeam": {
+        "id": 61,
+        "name": "Chelsea FC"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 5,
+          "away": 0
+        }
+      }
+    },
+    {
+      "id": 432102,
+      "utcDate": "2025-10-21T16:30:00Z",
+      "status": "FINISHED",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "id": 61,
+        "name": "Chelsea FC"
+      },
+      "awayTeam": {
+        "id": 57,
+        "name": "Arsenal FC"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 2
+        }
+      }
+    },
+    {
+      "id": 432103,
+      "utcDate": "2025-05-02T19:00:00Z",
+      "status": "FINISHED",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "id": 57,
+        "name": "Arsenal FC"
+      },
+      "awayTeam": {
+        "id": 61,
+        "name": "Chelsea FC"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 3,
+          "away": 1
+        }
+      }
+    }
+  ]
+}
